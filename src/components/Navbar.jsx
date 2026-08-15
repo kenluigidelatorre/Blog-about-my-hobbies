@@ -13,7 +13,7 @@ function Navbar() {
       <div className="container nav-inner">
         <Link to="/" className="brand" onClick={closeMenu}>
           <span className="brand-mark">K</span>
-          <span>My<span className="gradient-text">Blog</span></span>
+          <span>My<span className="gradient-text"> Personal Blog</span></span>
         </Link>
 
         <nav className={`nav-links ${open ? "open" : ""}`}>
