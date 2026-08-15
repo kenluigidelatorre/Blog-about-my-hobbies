@@ -31,7 +31,7 @@ function Contact({ preview = false }) {
         <div className="contact-layout">
           <div className="contact-copy">
             <p className="lead">Whether you want to talk about a post, share a recommendation, or simply say hi, send a message.</p>
-            <div className="contact-detail"><Mail size={20} /><span><small>Email</small>hello@myblog.local</span></div>
+            <div className="contact-detail"><Mail size={20} /><span><small>Email</small>kenluigidelatorre14@gmail.com</span></div>
             <div className="contact-detail"><MessageCircle size={20} /><span><small>Message</small>Always happy to hear from you.</span></div>
           </div>
 

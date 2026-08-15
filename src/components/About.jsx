@@ -50,10 +50,10 @@ function About({ preview = false }) {
           <div className="profile-card">
             <div className="avatar">K</div>
 
-            <h3>Ken Luigi</h3>
+            <h3>Ken Luigi </h3>
 
             <p className="profile-subtitle">
-              IT Student • Creator • Curious mind
+              IT Student • Curious mind
             </p>
 
             <div className="info-list">
