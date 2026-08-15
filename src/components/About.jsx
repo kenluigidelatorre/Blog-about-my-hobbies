@@ -23,7 +23,7 @@ function About({ preview = false }) {
             <p className="lead">
               Hi! I'm Ken, an IT student at Infotech Development System
               Colleges (IDSC). I enjoy listening to music, playing games,
-              taking photos, watching movies, stargazing, playing volleyball,
+              watching movies, stargazing, playing volleyball,
               and exploring technology.
             </p>
 
